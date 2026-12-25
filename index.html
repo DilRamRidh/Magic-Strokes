@@ -298,5 +298,35 @@ window.addEventListener('resize',size);
 window.addEventListener('pagehide',save);
 })();
 </script>
+  <details id="help">
+<summary>എങ്ങനെ കളിക്കാം?</summary>
+<p>അക്കങ്ങൾക്കിടയിൽ ഒരു ചിത്രം ഒളിഞ്ഞിരിപ്പുണ്ട്. ഓരോ അക്കത്തിനും ചേരുന്ന അടയാളം വരച്ചാൽ ചിത്രം തെളിഞ്ഞുവരും.</p>
+<ol>
+<li>Easy, Medium, Hard എന്നിവയിൽ ഒന്ന് തിരഞ്ഞെടുക്കുക.</li>
+<li>പട്ടികയിൽ നിന്ന് ഒരു ചിത്രം തിരഞ്ഞെടുക്കുക.</li>
+<li>താഴെയുള്ള ആറ് അടയാളങ്ങളിൽ ഒന്നിൽ തൊടുക. ആ അക്കമുള്ള കളങ്ങൾ മഞ്ഞ നിറമാകും.</li>
+<li>മഞ്ഞ കളങ്ങളിലൂടെ വിരലോടിക്കുക. തെറ്റായ കളത്തിൽ തൊട്ടാൽ അത് ചുവപ്പായി മിന്നും.</li>
+<li>എല്ലാ കളങ്ങളും നിറഞ്ഞാൽ ചിത്രവും പേരും കാണാം.</li>
+</ol>
+<p><b>ബട്ടണുകൾ</b></p>
+<ul>
+<li><b>+ / −</b>: വലുതാക്കാനും ചെറുതാക്കാനും. രണ്ട് വിരൽ കൊണ്ടും ചെയ്യാം.</li>
+<li><b>Neekkuka</b>: ഒരു വിരൽ കൊണ്ട് ചിത്രം നീക്കാൻ. വരയ്ക്കാൻ വീണ്ടും ഓഫ് ആക്കുക.</li>
+<li><b>Baaki evide?</b>: ബാക്കിയുള്ള ഒരു കളം കാണിച്ചുതരും.</li>
+<li><b>Hint</b>: കുറച്ച് കളങ്ങൾ തനിയെ നിറയ്ക്കും.</li>
+<li><b>Restart</b>: ആ ചിത്രം ആദ്യം മുതൽ തുടങ്ങും.</li>
+<li><b>Ente photo</b>: നിങ്ങളുടെ ഫോട്ടോ പസിൽ ആക്കും. മുഖത്തിന് Hard ആണ് നല്ലത്.</li>
+</ul>
+<p>കളി തനിയെ സേവ് ആകും. പിന്നീട് തുടരാം.</p>
+</details>
+<style>
+#help{margin-bottom:10px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0 12px;font-size:16px;line-height:1.6}
+#help summary{min-height:44px;line-height:44px;font-weight:600;cursor:pointer}
+#help ol,#help ul{padding-left:22px}
+#help li{margin-bottom:6px}
+</style>
+<script>
+(function(){var h=document.getElementById('help'),l=document.getElementById('lv');l.parentNode.insertBefore(h,l)})();
+</script>
 </body>
 </html>
